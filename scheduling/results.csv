@@ -1,0 +1,9 @@
+Algorithm,PID,Arrival,Burst,Waiting,Turnaround
+FCFS,1,0,8,0,8
+FCFS,2,1,4,7,11
+FCFS,3,2,9,10,19
+FCFS,4,3,5,18,23
+SJF,1,0,8,0,8
+SJF,2,1,4,7,11
+SJF,3,2,9,15,24
+SJF,4,3,5,9,14
